@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Inline goal",
+    "description": "A goal toggle in the composer tool row: turn on Goal and the next message becomes a persistent goal driven automatically across rounds by the native DSH goal engine. The same chip shows round progress and offers pause, resume, complete, and clear, with no separate goal list."
+  }
+}
